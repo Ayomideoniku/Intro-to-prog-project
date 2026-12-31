@@ -1,0 +1,2 @@
+food|40.0|Food
+Netflix|20.0|Entertainment
